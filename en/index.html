@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guilherme Leindecker · Senior QA Engineer</title>
+<meta name="claude:search" content="Personal portfolio page of a Senior QA Engineer, in English. Shows highlights, a career timeline, a carousel of quality case studies, GitHub projects, detailed experience, skills and contact. Clean light grey and white look with rounded cards and blue accent, with a dark theme; an online resume landing page.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="pt-BR" href="https://leindecker.github.io/">
+<link rel="alternate" hreflang="en" href="https://leindecker.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://leindecker.github.io/">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Guilherme Leindecker, Senior QA Engineer and SDET with 15 years in software quality and API, web and mobile test automation.">
+<style>
+  :root{
+    --bg:#f5f5f7; --card:#fff; --ink:#1d1d1f; --muted:#6e6e73; --line:#e3e3e8;
+    --accent:#0071e3; --accent-soft:#e8f1fc; --dark:#111113; --ok:#2e9d5b;
+    --r:22px; --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);
+    --surface:#fff; --hdr:rgba(255,255,255,.78); --nav:#424245; --btn:#e8e8ed; --btn-h:#dcdce1;
+    --big-ink:#2997ff; --chip-dark:#2a2a2e; color-scheme:light;
+  }
+  :root[data-theme=dark]{
+    --bg:#161618; --card:#1c1c1e; --ink:#f5f5f7; --muted:#a1a1a6; --line:#2c2c30;
+    --accent:#2997ff; --accent-soft:#0e2a47; --dark:#000; --ok:#30d158;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 28px rgba(0,0,0,.35);
+    --surface:#000; --hdr:rgba(0,0,0,.72); --nav:#d2d2d7; --btn:#2c2c30; --btn-h:#3a3a3e;
+    --chip-dark:#1c1c1e; color-scheme:dark;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+    --bg:#161618; --card:#1c1c1e; --ink:#f5f5f7; --muted:#a1a1a6; --line:#2c2c30;
+    --accent:#2997ff; --accent-soft:#0e2a47; --dark:#000; --ok:#30d158;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 28px rgba(0,0,0,.35);
+    --surface:#000; --hdr:rgba(0,0,0,.72); --nav:#d2d2d7; --btn:#2c2c30; --btn-h:#3a3a3e;
+    --chip-dark:#1c1c1e; color-scheme:dark;
+  }}
+  body,section.alt,header,.card,.case,.xp>li,.skills div,.bento article,.proj,.contact>*{transition:background-color .3s,color .3s}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--surface);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:88px 0}
+  section.alt{background:var(--bg)}
+  h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.02em;line-height:1.1;text-align:center;margin-bottom:48px;font-weight:700}
+  h2 small{display:block;color:var(--muted);font-weight:600}
+  h3{letter-spacing:-.01em}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+  .brand{font-weight:600;color:var(--ink);white-space:nowrap}
+  nav{display:flex;gap:22px}
+  nav a{color:var(--nav);font-size:13px}
+  nav a:hover{color:var(--ink)}
+  .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:10px 20px;font-size:15px;font-weight:500;transition:.2s}
+  .pill.primary{background:var(--accent);color:#fff}
+  .pill.primary:hover{background:#0077ed}
+  .pill.ghost{border:1px solid var(--accent);color:var(--accent)}
+  .pill.ghost:hover{background:var(--accent-soft)}
+  header .pill{padding:6px 14px;font-size:13px}
+  .hdr-r{display:flex;align-items:center;gap:10px}
+  .theme{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:.2s}
+  .theme:hover{background:var(--btn)}
+  .theme svg{width:18px;height:18px}
+  .theme .sun{display:none}
+  .lang{height:36px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;font-weight:600;display:grid;place-items:center;transition:.2s}
+  .lang:hover{background:var(--btn)}
+  :root[data-theme=dark] .theme .sun{display:block}:root[data-theme=dark] .theme .moon{display:none}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .sun{display:block}:root:not([data-theme=light]) .theme .moon{display:none}}
+  @media(max-width:860px){nav{display:none}}
+
+  /* hero */
+  .hero{padding:72px 0 88px}
+  .hero .wrap{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:center}
+  .avatar{width:260px;height:260px;border-radius:28px;background:linear-gradient(135deg,#1d1d1f,#3a3a40);color:#fff;display:grid;place-items:center;font-size:84px;font-weight:700;letter-spacing:-.03em;box-shadow:var(--shadow);overflow:hidden;position:relative}
+  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.03em;line-height:1.05}
+  .hero .tag{font-size:clamp(20px,2.4vw,26px);font-weight:600;margin:10px 0 16px}
+  .hero p.sum{color:var(--muted);font-size:17px;max-width:620px}
+  .hero .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+  @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.avatar{margin:0 auto;width:180px;height:180px;font-size:60px}.hero p.sum{margin:0 auto}.hero .cta{justify-content:center}}
+
+  /* destaques */
+  .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .bento article{background:var(--card);border-radius:var(--r);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+  .bento .lbl{font-size:13px;color:var(--muted);font-weight:600}
+  .bento .val{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:auto}
+  .bento .desc{font-size:14px;color:var(--muted)}
+  .bento .big{grid-row:span 2;background:var(--dark);color:#f5f5f7;border:1px solid var(--line);justify-content:space-between}
+  .bento .big .val{font-size:clamp(56px,7vw,84px);color:var(--big-ink);margin-top:0}
+  .bento .big .lbl,.bento .big .desc{color:#a1a1a6}
+  .bento .wide{grid-column:span 2}
+  @media(max-width:860px){.bento{grid-template-columns:1fr 1fr}.bento .wide{grid-column:span 2}}
+  @media(max-width:560px){.bento{grid-template-columns:1fr}.bento .wide{grid-column:auto}.bento .big{grid-row:auto}}
+
+  /* trajetória */
+  .timeline{list-style:none;position:relative;max-width:820px;margin:0 auto}
+  .timeline:before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .timeline>li{position:relative;padding-left:64px;margin-bottom:36px}
+  .timeline .dot{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:14px}
+  .timeline .now .dot{background:var(--accent);color:#fff}
+  .timeline .card{background:var(--card);border-radius:var(--r);padding:24px 28px;box-shadow:var(--shadow)}
+  .timeline .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+  .timeline .yr{font-size:13px;color:var(--accent);font-weight:700}
+  .badge{font-size:12px;font-weight:600;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .badge.on{background:var(--accent-soft);color:var(--accent)}
+  .timeline h3{font-size:21px;margin-top:2px}
+  .timeline .co{color:var(--muted);font-size:15px;margin-bottom:6px}
+  .checks{list-style:none;margin-top:10px;display:grid;gap:6px}
+  .checks li{font-size:15px;padding-left:24px;position:relative}
+  .checks li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+
+  /* carrossel */
+  .head-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px;gap:16px}
+  .head-row h2{margin:0;text-align:left}
+  .arrows{display:flex;gap:10px}
+  .arrows button{width:44px;height:44px;border-radius:50%;border:none;background:var(--btn);font-size:22px;cursor:pointer;color:var(--ink);transition:.2s}
+  .arrows button:hover:not(:disabled){background:var(--btn-h)}
+  .arrows button:disabled{opacity:.35;cursor:default}
+  .track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+  .track::-webkit-scrollbar{display:none}
+  .case{flex:0 0 min(520px,86%);scroll-snap-align:start;background:var(--card);border-radius:var(--r);padding:32px;box-shadow:var(--shadow)}
+  .case .sector{font-size:13px;font-weight:600;color:var(--accent)}
+  .case h3{font-size:26px;margin:6px 0 20px;line-height:1.2}
+  .case dl{display:grid;gap:14px}
+  .case dt{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+  .case dd{font-size:15px}
+  .case dd.res{font-weight:600}
+
+  /* projetos */
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .proj{background:var(--bg);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:10px}
+  .proj h3 a{color:var(--ink)}
+  .proj p{color:var(--muted);font-size:15px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
+  .chips li{font-size:12px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+  .proj .more{margin-top:auto;font-weight:500}
+  .proj.dark{background:var(--dark);color:#f5f5f7;border:1px solid var(--line)}
+  .proj.dark h3 a{color:#f5f5f7}
+  .proj.dark p{color:#a1a1a6}
+  .proj.dark .chips li{background:var(--chip-dark);border-color:#3a3a40;color:#f5f5f7}
+  .proj.dark .more{color:#2997ff}
+  .all{text-align:center;margin-top:32px;font-weight:500}
+
+  /* experiência */
+  .xp{list-style:none;display:grid;gap:20px}
+  .xp>li{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:32px;display:grid;grid-template-columns:1.6fr 1fr;gap:32px}
+  .xp .when{font-size:13px;color:var(--accent);font-weight:700}
+  .xp h3{font-size:22px;margin:4px 0 2px}
+  .xp .co{color:var(--muted);font-size:15px}
+  .xp .ctx{font-size:15px;margin:12px 0 4px}
+  .sub{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:18px 0 8px}
+  .xp ul.act{padding-left:18px;display:grid;gap:6px;font-size:15px}
+  .xp aside{background:var(--bg);border-radius:16px;padding:20px;align-self:start}
+  .xp aside .sub:first-child{margin-top:0}
+  .xp details{grid-column:1/-1}
+  @media(max-width:760px){.xp>li{grid-template-columns:1fr;padding:24px}}
+  .xp-more{text-align:center;margin-top:24px}
+  .xp-more button{font:inherit}
+  .xp .hidden{display:none}
+
+  /* competências */
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .skills div{background:var(--card);border-radius:var(--r);padding:24px 28px;box-shadow:var(--shadow)}
+  .skills h3{font-size:17px;margin-bottom:6px}
+  .skills p{color:var(--muted);font-size:15px}
+
+  /* contato */
+  .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .contact>*{background:var(--bg);border-radius:var(--r);padding:28px;color:var(--ink);display:flex;flex-direction:column;gap:4px;transition:.2s}
+  .contact a.c:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .contact .lbl{font-size:13px;color:var(--muted);font-weight:600}
+  .contact .v{font-size:19px;font-weight:600;word-break:break-all}
+  .contact .go{color:var(--accent);margin-top:12px;font-weight:500}
+  .contact .btns{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .contact button{font:inherit;cursor:pointer;background:none}
+  @media(max-width:860px){.contact{grid-template-columns:1fr}}
+  .center{text-align:center;margin-top:-24px;margin-bottom:40px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--surface);padding:10px 18px;border-radius:999px;font-size:14px;transition:.3s;z-index:99}
+  .toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home">Guilherme Leindecker</a>
+    <nav aria-label="Main">
+      <a href="#highlights">Highlights</a>
+      <a href="#journey">Journey</a>
+      <a href="#cases">Cases</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <div class="hdr-r">
+      <a class="lang" href="../" hreflang="pt-BR" lang="pt-BR" title="Versão em português" onclick="try{localStorage.setItem('lang','pt')}catch(e){}">PT</a>
+      <button class="theme" id="theme" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="pill primary" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="avatar" aria-label="Photo of Guilherme Leindecker">
+        GL
+        <!-- To use your photo: put foto.jpg in the site root and uncomment the line below -->
+        <!-- <img src="../foto.jpg" alt="Photo of Guilherme Leindecker" onerror="this.remove()"> -->
+      </div>
+      <div>
+        <h1>Senior QA Engineer</h1>
+        <p class="tag">Quality that gets there before the bug.</p>
+        <p class="sum">15 years in software quality, most of them in fintech. API, web and mobile test automation with Java, TypeScript, JavaScript and Python, using RestAssured, Playwright, Selenium, Appium and Robot Framework. I build test frameworks and quality processes from scratch, using AI to speed up test creation.</p>
+        <div class="cta">
+          <a class="pill primary" href="#contact">Contact</a>
+          <a class="pill ghost" href="Guilherme_Leindecker_Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="alt" id="highlights">
+    <div class="wrap">
+      <h2 class="reveal">Highlights</h2>
+      <div class="bento">
+        <article class="big reveal">
+          <p class="lbl">QA experience</p>
+          <p class="val">15 years</p>
+          <p class="desc">Testing software since 2011, from QA Analyst to QA Tech Lead and member of a Quality Center of Excellence (CoE).</p>
+        </article>
+        <article class="reveal">
+          <p class="lbl">Regression</p>
+          <p class="val">2 days → 30 min</p>
+          <p class="desc">Manual regression replaced by API automation in Java + RestAssured.</p>
+        </article>
+        <article class="reveal">
+          <p class="lbl">Speed with AI</p>
+          <p class="val">115+ scenarios</p>
+          <p class="desc">Playwright + TypeScript framework built from scratch in 2 weeks, with Amazon Q.</p>
+        </article>
+        <article class="reveal">
+          <p class="lbl">Automated layers</p>
+          <p class="val">API · Web · Mobile</p>
+          <p class="desc">RestAssured, Playwright, Selenium, Appium and Robot Framework.</p>
+        </article>
+        <article class="reveal">
+          <p class="lbl">Financial sector</p>
+          <p class="val">4 projects</p>
+          <p class="desc">PagBank, Agibank, a digital card app and my current financial squad.</p>
+        </article>
+        <article class="wide reveal">
+          <p class="lbl">Generative AI</p>
+          <p class="val">More coverage, less time.</p>
+          <p class="desc">Antigravity, Amazon Q, Gemini, GitHub Copilot and Claude for building frameworks, generating Gherkin scenarios from Jira stories and critically reviewing generated code.</p>
+        </article>
+        <article class="reveal">
+          <p class="lbl">Microservices</p>
+          <p class="val">Kafka · Datadog · Splunk</p>
+          <p class="desc">Used day to day to validate messaging, logs and monitoring in manual testing (not automated).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey">
+    <div class="wrap">
+      <h2 class="reveal">15 years in quality<small>from web automation to technical leadership</small></h2>
+      <ol class="timeline">
+        <li class="reveal now">
+          <span class="dot">26</span>
+          <div class="card">
+            <div class="top"><p class="yr">2026</p><span class="badge on">Current</span></div>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">Datum Inf. · financial sector</p>
+            <ul class="checks">
+              <li>API automation from scratch in Java + RestAssured, with Antigravity (AI)</li>
+              <li>80% of critical scenarios automated within 2 months</li>
+              <li>Regression from 2 days down to under 30 minutes</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">25</span>
+          <div class="card">
+            <div class="top"><p class="yr">2025 – 2026</p><span class="badge">5 months</span></div>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">Soluevo</p>
+            <ul class="checks">
+              <li>Playwright + TypeScript framework from scratch with Amazon Q: 115+ scenarios in 2 weeks</li>
+              <li>Built the CI/CD pipeline in GitHub Actions, with emulators for mobile automation</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">24</span>
+          <div class="card">
+            <div class="top"><p class="yr">2024 – 2025</p><span class="badge">1 year</span></div>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">TQI · PagBank</p>
+            <ul class="checks">
+              <li>PagBank's security and authentication squad</li>
+              <li>API tests with Java, RestAssured and Spring Boot</li>
+              <li>Monitoring with Splunk and AWS</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">20</span>
+          <div class="card">
+            <div class="top"><p class="yr">2020 – 2024</p><span class="badge">4 years</span></div>
+            <h3>Senior QA Engineer · Tech Interview Recruiter</h3>
+            <p class="co">South System · digital card</p>
+            <ul class="checks">
+              <li>Mobile automation project built from scratch: stack, architecture and standards</li>
+              <li>Mobile (Appium, BrowserStack) and API (RestAssured) frameworks for Android and iOS</li>
+              <li>Technical interviews for QA hiring</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">18</span>
+          <div class="card">
+            <div class="top"><p class="yr">2018 – 2020</p><span class="badge">2 years, 4 months</span></div>
+            <h3>QA Tech Lead · Senior QA Engineer</h3>
+            <p class="co">Agibank · Softplan</p>
+            <ul class="checks">
+              <li>QA technical leadership at a fintech, with contract testing (Pact) and ETL validation</li>
+              <li>Automation strategy with Python and Robot Framework integrated into Jenkins</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">14</span>
+          <div class="card">
+            <div class="top"><p class="yr">2014 – 2018</p><span class="badge">4 years</span></div>
+            <h3>QA Senior Automation · QA Analyst</h3>
+            <p class="co">Neogrid · DBServer (Dell) · E-core</p>
+            <ul class="checks">
+              <li>Automation with Java, Selenium, Protractor and C#, plus performance testing with JMeter</li>
+              <li>Quality focal point and Scrum Master at Neogrid</li>
+              <li>Worked with a global team at Dell Technologies</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="dot">11</span>
+          <div class="card">
+            <div class="top"><p class="yr">2011</p><span class="badge">2 years, 8 months</span></div>
+            <h3>QA Analyst · QA Automation Analyst</h3>
+            <p class="co">Kinghost</p>
+            <ul class="checks">
+              <li>CI pipeline built from scratch, with a full daily suite and smoke tests on every commit</li>
+              <li>Automated regression with Selenium WebDriver and PHP</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="alt" id="cases">
+    <div class="wrap">
+      <div class="head-row reveal">
+        <h2>Quality cases</h2>
+        <div class="arrows">
+          <button id="prev" aria-label="Previous case">‹</button>
+          <button id="next" aria-label="Next case">›</button>
+        </div>
+      </div>
+      <div class="track" id="track" aria-label="Quality cases">
+        <article class="case">
+          <p class="sector">Datum · Financial sector</p>
+          <h3>A 2-day regression in 30 minutes.</h3>
+          <dl>
+            <dt>Challenge</dt><dd>A squad with no API automation, a two-day manual regression and maturity targets set by the Quality CoE.</dd>
+            <dt>Approach</dt><dd>Java + RestAssured project from scratch with Data Factory, DTOs, Entities and Models; Antigravity to speed up test writing; AI-generated Gherkin scenarios from Jira stories; SonarQube Quality Gates on PRs.</dd>
+            <dt>Result</dt><dd class="res">80% of critical and 70% of non-critical scenarios automated within 2 months; regression under 30 minutes.</dd>
+          </dl>
+        </article>
+        <article class="case">
+          <p class="sector">Soluevo · ERP</p>
+          <h3>115+ scenarios in two weeks.</h3>
+          <dl>
+            <dt>Challenge</dt><dd>An ERP platform with no API test framework and no automated coverage in the pipeline.</dd>
+            <dt>Approach</dt><dd>Playwright + TypeScript framework built from scratch with Amazon Q Agent, database validation and CI/CD execution.</dd>
+            <dt>Result</dt><dd class="res">Over 115 automated API scenarios in 2 weeks, running on every build.</dd>
+          </dl>
+        </article>
+        <article class="case">
+          <p class="sector">South System · Digital card</p>
+          <h3>Mobile automation from scratch.</h3>
+          <dl>
+            <dt>Challenge</dt><dd>A financial app for Android and iOS with no automation project and manual regression.</dd>
+            <dt>Approach</dt><dd>Defined stack, architecture and standards; Appium + BrowserStack for mobile, RestAssured for API and pipelines in Jenkins and Azure DevOps.</dd>
+            <dt>Result</dt><dd class="res">A complete mobile and API automation strategy, maintained by the team for 4 years.</dd>
+          </dl>
+        </article>
+        <article class="case">
+          <p class="sector">TQI · PagBank</p>
+          <h3>Security and authentication, no surprises.</h3>
+          <dl>
+            <dt>Challenge</dt><dd>Critical authentication flows and pipelines with flaky tests.</dd>
+            <dt>Approach</dt><dd>Shift-left in refinement, API tests with Java, RestAssured and Spring Boot, and analysis of Jenkins reports.</dd>
+            <dt>Result</dt><dd class="res">Less flakiness and fewer pipeline failures, with monitoring in Splunk and AWS.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <h2 class="reveal">GitHub projects</h2>
+      <div class="projects">
+        <article class="proj dark reveal">
+          <h3><a href="https://github.com/leindecker/restful-api-tests" target="_blank" rel="noopener">restful-api-tests</a></h3>
+          <p>REST API tests with Playwright and TypeScript: structure, best practices, and contract and data validation.</p>
+          <ul class="chips"><li>Playwright</li><li>TypeScript</li><li>REST API</li><li>CI/CD</li></ul>
+          <a class="more" href="https://github.com/leindecker/restful-api-tests" target="_blank" rel="noopener">View on GitHub ›</a>
+        </article>
+        <article class="proj reveal">
+          <h3><a href="https://github.com/leindecker" target="_blank" rel="noopener">Other repositories</a></h3>
+          <p>Studies and test automation projects for web, mobile and API in Java, TypeScript and Python.</p>
+          <ul class="chips"><li>Java</li><li>RestAssured</li><li>Selenium</li><li>Appium</li></ul>
+          <a class="more" href="https://github.com/leindecker" target="_blank" rel="noopener">View profile ›</a>
+        </article>
+      </div>
+      <p class="all"><a href="https://github.com/leindecker?tab=repositories" target="_blank" rel="noopener">See all repositories ›</a></p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="alt" id="experience">
+    <div class="wrap">
+      <h2 class="reveal">Experience</h2>
+      <ol class="xp" id="xp">
+        <li class="reveal">
+          <div>
+            <p class="when">May 2026 – Present · Remote</p>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">Datum Inf.</p>
+            <p class="ctx">QA for a financial-sector squad, responsible for the team's quality culture, following KPIs and maturity metrics from the Quality CoE.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Built the API automation project from scratch in Java + RestAssured, with Data Factory, DTOs, Entities and Models.</li>
+              <li>AI-generated Gherkin scenarios from Jira stories.</li>
+              <li>Code versioning and Pull Request approval, enforcing SonarQube Quality Gates.</li>
+              <li>Manual and API testing in Postman, test data in Google Cloud Spanner and observability testing in Datadog.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Achievements</p>
+            <ul class="checks">
+              <li>80% of critical scenarios automated within 2 months (70% of non-critical)</li>
+              <li>Regression from 2 days down to under 30 minutes</li>
+            </ul>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Java</li><li>RestAssured</li><li>Antigravity</li><li>Postman</li><li>SonarQube</li><li>Google Spanner</li><li>Datadog</li><li>Jira</li></ul>
+          </aside>
+        </li>
+        <li class="reveal">
+          <div>
+            <p class="when">Dec 2025 – May 2026 · Remote</p>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">Soluevo</p>
+            <p class="ctx">End-to-end automation for a Flutter mobile app and an ERP platform, within the Quality CoE.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Functional and regression automation for the Flutter app.</li>
+              <li>Built the CI/CD pipeline in GitHub Actions, with emulator provisioning for mobile automation.</li>
+              <li>E2E web and API tests for the ERP with Playwright + TypeScript, using Amazon Q Agent.</li>
+              <li>Shift-left in refinement and execution metrics in Zephyr Scale.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Achievement</p>
+            <ul class="checks"><li>115+ automated API scenarios with database validation in 2 weeks</li></ul>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Appium</li><li>Robot Framework</li><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li><li>Zephyr</li></ul>
+          </aside>
+        </li>
+        <li class="reveal">
+          <div>
+            <p class="when">Dec 2024 – Dec 2025 · Remote</p>
+            <h3>Senior Quality Assurance Engineer</h3>
+            <p class="co">TQI Outsourcing · PagBank</p>
+            <p class="ctx">Security and authentication squad, ensuring the reliability of critical financial services.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Backlog refinement with developers to find edge cases and ensure testability.</li>
+              <li>API tests with Java, RestAssured and Spring Boot.</li>
+              <li>Manual backend and frontend testing of authentication flows.</li>
+              <li>Monitoring with Splunk and AWS tools.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Achievement</p>
+            <ul class="checks"><li>Less flakiness and fewer failures through analysis of Jenkins reports</li></ul>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Java</li><li>RestAssured</li><li>Spring Boot</li><li>Jenkins</li><li>Splunk</li><li>AWS</li></ul>
+          </aside>
+        </li>
+        <li class="reveal">
+          <div>
+            <p class="when">Dec 2020 – Dec 2024 · Remote</p>
+            <h3>Senior QA Engineer · Tech Interview Recruiter</h3>
+            <p class="co">South System</p>
+            <p class="ctx">QA focal point for a digital card squad, owning the mobile and API automation strategy.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Mobile (Appium, BrowserStack) and API (RestAssured) frameworks for Android and iOS.</li>
+              <li>Selenium framework with Page Object Model and JUnit.</li>
+              <li>UI, API, performance and accessibility testing.</li>
+              <li>Regression pipelines in Jenkins and Azure DevOps; technical interviews for QA hires.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Achievement</p>
+            <ul class="checks"><li>Mobile automation project built from scratch: stack, architecture and standards</li></ul>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Java</li><li>Appium</li><li>RestAssured</li><li>Selenium</li><li>BrowserStack</li><li>Azure DevOps</li><li>MongoDB</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Jan 2019 – Nov 2020</p>
+            <h3>Senior QA Engineer</h3>
+            <p class="co">Softplan</p>
+            <p class="ctx">Automated regression for legal software, leading the end-to-end automation strategy.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Acceptance and regression tests with Python and Robot Framework.</li>
+              <li>Tests integrated into Jenkins for continuous feedback.</li>
+              <li>API testing with SoapUI and Postman; test data in SQL Server and Oracle.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Python</li><li>Robot Framework</li><li>Oracle</li><li>Jenkins</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Jul 2018 – Jan 2019</p>
+            <h3>QA Tech Lead</h3>
+            <p class="co">Agibank</p>
+            <p class="ctx">Quality initiatives at a fintech, with scalable frameworks and quality built in early in the SDLC.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Automation with Java, RestAssured, Katalon and Pact.IO (contract testing).</li>
+              <li>Data validation in Oracle and SQL Server and ETL validation with Kettle (Pentaho).</li>
+              <li>Environments and pipelines with Docker and Jenkins; Agile Tester in Scrum.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Java</li><li>RestAssured</li><li>Katalon</li><li>Pact</li><li>Docker</li><li>Jenkins</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Nov 2016 – Jul 2018</p>
+            <h3>QA Senior Automation</h3>
+            <p class="co">E-core</p>
+            <p class="ctx">Automation team in a distributed Scrum squad.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>UI tests with Selenium WebDriver and Protractor (JavaScript/Jasmine).</li>
+              <li>API testing with Postman and load/performance testing with JMeter.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Selenium</li><li>Protractor</li><li>JavaScript</li><li>JMeter</li><li>Jira</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Jul 2016 – Nov 2016</p>
+            <h3>QA Analyst</h3>
+            <p class="co">DBServer · contractor at Dell Technologies</p>
+            <p class="ctx">Requirements analysis and WebService automation with a global team.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>WebService automation with Visual Studio and C#.</li>
+              <li>API testing with SoapUI and Oracle validation; test lifecycle in TFS.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>C#</li><li>SoapUI</li><li>Oracle</li><li>TFS</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Jun 2014 – Jun 2016</p>
+            <h3>QA Senior Automation</h3>
+            <p class="co">Neogrid</p>
+            <p class="ctx">Quality focal point and Scrum Master for the team.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Automation with Java and Selenium WebDriver.</li>
+              <li>Performance testing with JMeter; pipelines in Jenkins and Bamboo.</li>
+              <li>Documentation of features, test cases and scenarios.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Java</li><li>Selenium</li><li>JMeter</li><li>Jenkins</li><li>Bamboo</li></ul>
+          </aside>
+        </li>
+        <li class="reveal hidden">
+          <div>
+            <p class="when">Oct 2011 – Jun 2014</p>
+            <h3>QA Analyst · QA Automation Analyst</h3>
+            <p class="co">Kinghost</p>
+            <p class="ctx">Product quality across multiple squads at a hosting company.</p>
+            <p class="sub">Responsibilities</p>
+            <ul class="act">
+              <li>Automated regression with Selenium WebDriver and PHP.</li>
+              <li>CI server with a daily full suite and smoke tests on every commit.</li>
+              <li>Manual regression, integration and functional testing.</li>
+            </ul>
+          </div>
+          <aside>
+            <p class="sub">Tools</p>
+            <ul class="chips"><li>Selenium</li><li>PHP</li><li>CI</li></ul>
+          </aside>
+        </li>
+      </ol>
+      <div class="xp-more"><button class="pill ghost" id="xpBtn" type="button">Show earlier experience</button></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills">
+        <div class="reveal"><h3>Automation</h3><p>Playwright, Selenium, Appium, Robot Framework, Protractor, Katalon, JUnit, BDD (Gherkin)</p></div>
+        <div class="reveal"><h3>Languages</h3><p>Java, TypeScript, JavaScript, Python, C#, PHP</p></div>
+        <div class="reveal"><h3>APIs and contracts</h3><p>RestAssured, Postman, SoapUI, Pact, Spring Boot</p></div>
+        <div class="reveal"><h3>Messaging and observability</h3><p>Kafka, Datadog, Splunk and AWS, used for manual validation and monitoring, not automated</p></div>
+        <div class="reveal"><h3>Test types</h3><p>API, E2E, mobile, regression, integration, contract, performance (JMeter), accessibility, ETL</p></div>
+        <div class="reveal"><h3>Databases</h3><p>Oracle, MS SQL Server, MongoDB, Google Cloud Spanner</p></div>
+        <div class="reveal"><h3>CI/CD and infra</h3><p>GitHub Actions, Jenkins, Azure DevOps, Bamboo, Docker, BrowserStack, SonarQube, Git</p></div>
+        <div class="reveal"><h3>Test management</h3><p>Jira, Xray, Zephyr Scale, TFS</p></div>
+        <div class="reveal"><h3>AI for testing</h3><p>Antigravity, Amazon Q, Gemini, GitHub Copilot, Claude</p></div>
+        <div class="reveal"><h3>Methodologies</h3><p>Scrum, Kanban, shift-left, Quality CoE with maturity KPIs</p></div>
+        <div class="reveal"><h3>Leadership</h3><p>QA Tech Lead, Scrum Master, technical interviews, quality culture in the squad</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <h2 class="reveal">Let's talk</h2>
+      <p class="center reveal"><a class="pill primary" href="Guilherme_Leindecker_Resume.pdf" download>Download resume</a></p>
+      <div class="contact">
+        <a class="c reveal" href="https://www.linkedin.com/in/guilherme-leindecker/" target="_blank" rel="noopener">
+          <p class="lbl">LinkedIn</p><p class="v">in/guilherme-leindecker</p><span class="go">View profile ›</span>
+        </a>
+        <a class="c reveal" href="https://github.com/leindecker" target="_blank" rel="noopener">
+          <p class="lbl">GitHub</p><p class="v">leindecker</p><span class="go">View repositories ›</span>
+        </a>
+        <div class="reveal">
+          <p class="lbl">Email</p><p class="v" id="mail">leindecker.guilherme@gmail.com</p>
+          <div class="btns">
+            <a class="pill primary" href="mailto:leindecker.guilherme@gmail.com">Send email</a>
+            <button class="pill ghost" id="copy" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Guilherme Leindecker dos Santos · Florianópolis, Brazil · 2026</footer>
+<div class="toast" id="toast" role="status">Email copied</div>
+
+<script>
+  // reveal on scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }) : null;
+  document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+  // cases carousel
+  const track = document.getElementById('track'), prev = document.getElementById('prev'), next = document.getElementById('next');
+  const step = () => track.querySelector('.case').offsetWidth + 20;
+  const upd = () => { prev.disabled = track.scrollLeft < 8; next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8; };
+  prev.onclick = () => track.scrollBy({ left: -step(), behavior: 'smooth' });
+  next.onclick = () => track.scrollBy({ left: step(), behavior: 'smooth' });
+  track.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
+
+  // earlier experience
+  const xpBtn = document.getElementById('xpBtn');
+  xpBtn.onclick = () => {
+    const hidden = document.querySelectorAll('#xp .hidden');
+    if (hidden.length) { hidden.forEach(li => { li.classList.remove('hidden'); li.classList.add('was-hidden', 'in'); }); xpBtn.textContent = 'Show less'; }
+    else { document.querySelectorAll('#xp .was-hidden').forEach(li => li.classList.add('hidden')); xpBtn.textContent = 'Show earlier experience'; document.getElementById('experience').scrollIntoView(); }
+  };
+
+  // light/dark theme
+  const root = document.documentElement;
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  document.getElementById('theme').onclick = () => {
+    const t = isDark() ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('theme', t); } catch (e) {}
+  };
+
+  // copy email
+  document.getElementById('copy').onclick = async () => {
+    const t = document.getElementById('toast'), mail = document.getElementById('mail').textContent;
+    try { await navigator.clipboard.writeText(mail); t.textContent = 'Email copied'; }
+    catch { t.textContent = mail; }
+    t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800);
+  };
+</script>
+</body>
+</html>
